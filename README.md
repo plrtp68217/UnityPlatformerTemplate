@@ -14,9 +14,9 @@
 
 Вы можете получить доступ к этой модели из любой точки вашего кода следующим образом:
 
-csharp
-
+```csharp
 var model = Simulation.GetModel();
+```
 
 #### Token Controller
 
